@@ -1,7 +1,7 @@
 # LibraNet – Java Library Management Prototype
 
 **Author:** Samriddhi Singh  
-**University:** [Your University Name]  
+**University:** KIIT UNIVERSITY  
 
 ---
 
